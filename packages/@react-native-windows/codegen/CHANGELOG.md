@@ -1,8 +1,17 @@
 # Change Log - @react-native-windows/codegen
 
-<!-- This log was last generated on Wed, 04 Nov 2026 19:50:02 GMT and should not be manually modified. -->
+<!-- This log was last generated on Sun, 06 Dec 2026 04:16:04 GMT and should not be manually modified. -->
 
 <!-- Start content -->
+
+## 0.0.0-canary.136
+
+Sun, 06 Dec 2026 04:16:04 GMT
+
+### Changes
+
+- Update minimatch to ^11.0.9 (vmorozov@microsoft.com)
+- Update to TypeScript 6 (30809111+acoates-ms@users.noreply.github.com)
 
 ## 0.0.0-canary.135
 
